@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f7f4ef">
+  <title>Painel dos noivos | Alisson & Rafaela</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/painel.css">
+</head>
+<body>
+  <main class="login" id="login" hidden>
+    <form id="login-form">
+      <div class="monogram">A <i>&</i> R</div>
+      <h1>Painel dos noivos</h1>
+      <label>Usuário<input name="username" autocomplete="username" autocapitalize="none" required></label>
+      <label>Senha<input name="password" type="password" autocomplete="current-password" required></label>
+      <button class="primary">Entrar</button>
+      <p class="error" id="login-error" role="alert"></p>
+    </form>
+  </main>
+
+  <div id="panel" hidden>
+    <header>
+      <div class="monogram">A <i>&</i> R</div>
+      <nav>
+        <a href="/" target="_blank" rel="noopener">Ver o site ↗&#xFE0E;</a>
+        <button class="link" id="logout">Sair</button>
+      </nav>
+    </header>
+    <main>
+      <h1>Olá, noivos!</h1>
+      <div class="stats" id="stats"></div>
+
+      <section>
+        <h2>Aguardando você</h2>
+        <p class="hint">Confira se o Pix caiu na conta e confirme. Enquanto isso, o presente fica travado no site.</p>
+        <div id="awaiting"></div>
+      </section>
+
+      <section>
+        <div class="section-title">
+          <h2>Presentes</h2>
+          <button class="primary" id="new-gift">+ Novo presente</button>
+        </div>
+        <div class="gifts" id="gifts"></div>
+      </section>
+
+      <section>
+        <h2>Recebidos</h2>
+        <div id="confirmed"></div>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="gift-dialog">
+    <form id="gift-form">
+      <h2 id="gift-dialog-title"></h2>
+      <label class="photo-field">
+        <span class="photo" id="photo-preview"></span>
+        <span class="photo-action">Escolher foto</span>
+        <input type="file" id="photo-input" accept="image/jpeg,image/png,image/webp">
+      </label>
+      <label>Nome<input name="name" maxlength="80" required></label>
+      <label>Descrição<textarea name="description" maxlength="300" rows="2"></textarea></label>
+      <fieldset>
+        <legend>Como as pessoas presenteiam</legend>
+        <label class="check"><input type="radio" name="kind" value="whole" checked><span>Presente inteiro<small>Uma pessoa dá o valor todo, e o presente trava.</small></span></label>
+        <label class="check"><input type="radio" name="kind" value="quotas"><span>Em cotas<small>Várias pessoas dividem o valor até completar.</small></span></label>
+        <label class="check"><input type="radio" name="kind" value="open"><span>Valor livre<small>Cada um escolhe quanto dar, e nunca trava.</small></span></label>
+      </fieldset>
+      <label><span id="price-label">Valor (R$)</span><input name="price" type="number" inputmode="decimal" min="1" max="50000" step="0.01" required></label>
+      <label id="quotas-field" hidden>Em quantas cotas<input name="quotas" type="number" inputmode="numeric" min="2" max="500" step="1"><small id="quota-preview" aria-live="polite"></small></label>
+      <p class="error" id="gift-error" role="alert"></p>
+      <div class="actions">
+        <button type="button" class="secondary" data-close>Cancelar</button>
+        <button class="primary">Salvar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="received-dialog">
+    <form id="received-form">
+      <h2>Marcar como recebido</h2>
+      <p class="hint" id="received-gift"></p>
+      <label>Quem presenteou<input name="guestName" maxlength="80" required></label>
+      <label id="received-quotas" hidden>Quantas cotas<input name="quotas" type="number" inputmode="numeric" min="1" step="1"></label>
+      <label id="received-price">Valor recebido (R$)<input name="price" type="number" inputmode="decimal" min="1" max="50000" step="0.01" required></label>
+      <p class="error" id="received-error" role="alert"></p>
+      <div class="actions">
+        <button type="button" class="secondary" data-close>Cancelar</button>
+        <button class="primary">Marcar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <p class="toast" id="toast" role="status"></p>
+  <script type="module" src="/painel.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+// Lista de exemplo para avaliar o visual. Fotos do Unsplash, com licença de uso gratuito.
+const photo = id => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=800&h=600&q=75`;
+
+export const demoGifts = [
+  { name: "Café da manhã na cama", description: "Para começar os dias da nossa vida a dois com carinho.", price: 80, photo: photo("1641924676578-ed2792eb24de") },
+  { name: "Jantar a dois", description: "Uma noite especial para celebrar essa nova fase.", price: 150, photo: photo("1767547909570-c96777094294") },
+  { name: "Cafeteira", description: "Porque nenhum dia começa antes do café.", price: 399, photo: photo("1707241358597-bafcc8a8e73d") },
+  { name: "Lua de mel", description: "Uma contribuição para criar lembranças inesquecíveis.", price: 250, open: true, photo: photo("1603477849227-705c424d1d80") },
+  { name: "Jogo de taças", description: "Para brindar a nossa história e o que vem pela frente.", price: 238, photo: photo("1558670426-931963635470") },
+  { name: "Aparelho de jantar", description: "Para receber vocês na nossa casa.", price: 289, photo: photo("1631008788127-57317667a0d2") },
+  { name: "Jogo de panelas", description: "Para os almoços de domingo e as receitas que vamos inventar.", price: 389, photo: photo("1511224931379-b4e4324ea7fc") },
+  { name: "Pizza da mudança", description: "Caixas por todo lado e ninguém com vontade de cozinhar.", price: 60, photo: photo("1534308983496-4fabb1a015ee") },
+  { name: "Smart TV", description: "Para as maratonas de série no sofá.", price: 2500, quotas: 25, photo: photo("1593784991251-92ded75ea290") },
+  { name: "Air fryer", description: "A verdadeira dona da cozinha.", price: 450, photo: photo("1695089028114-ce28248f0ab9") },
+  { name: "Robô aspirador", description: "Para ninguém discutir de quem é a vez de limpar.", price: 900, photo: photo("1653990480360-31a12ce9723e") },
+  { name: "Noite de cinema", description: "Pipoca, filme e momentos juntinhos.", price: 50, photo: photo("1707063017149-a3cd268776c4") },
+  { name: "Geladeira", description: "O coração da cozinha, de portas abertas para as visitas.", price: 3500, quotas: 35, photo: photo("1674143941110-f7ef253ea1f4") },
+  { name: "Churrasco com os amigos", description: "O primeiro de muitos na casa nova.", price: 200, photo: photo("1558030137-d464dd688b00") },
+  { name: "Jogo de cama", description: "Para deixar nosso cantinho mais aconchegante.", price: 159, photo: photo("1634208006171-6713e0c9a25e") },
+  { name: "Passeio de barco", description: "Uma tarde no mar durante a viagem.", price: 300, photo: photo("1542402972-2d8a2c7df5a6") },
+  { name: "Batedeira", description: "Para os bolos de aniversário que vêm por aí.", price: 420, photo: photo("1564940735784-b15466e8dc09") },
+  { name: "Máquina de lavar", description: "Porque roupa suja se lava em casa.", price: 2400, quotas: 24, photo: photo("1626806819282-2c1dc01a5e0c") },
+  { name: "Brinde com champanhe", description: "Um brinde aos noivos na primeira noite de casados.", price: 90, photo: photo("1580657274234-7339717f4541") },
+  { name: "Diária de hotel", description: "Uma noite a mais na lua de mel.", price: 600, photo: photo("1689729738817-fb1f4256769d") },
+  { name: "Faqueiro", description: "Para a mesa posta dos dias especiais e dos comuns também.", price: 180, photo: photo("1607637508078-17fa89da51b6") },
+  { name: "Tábua de frios", description: "Queijo, vinho e conversa sem hora para acabar.", price: 110, photo: photo("1692311590333-11db3b128650") },
+  { name: "Liquidificador", description: "Vitamina de manhã, bolo à tarde.", price: 128, photo: photo("1654064754916-e3edeb09c042") },
+  { name: "Passagens aéreas", description: "Para a nossa primeira viagem de casados decolar.", price: 1200, quotas: 12, photo: photo("1593182440709-4b7b56482c55") },
+  { name: "Manta para o sofá", description: "Uma só, para dividir no frio.", price: 130, photo: photo("1674475760738-8c7af859f821") },
+  { name: "Sofá", description: "Onde a gente vai dizer que é só mais um episódio.", price: 2800, quotas: 28, photo: photo("1555041469-a586c61ea9bc") },
+  { name: "Micro-ondas", description: "Para salvar o jantar nos dias corridos.", price: 650, photo: photo("1585659722983-3a675dabf23d") },
+  { name: "Jogo de toalhas", description: "Macias, para a casa nova.", price: 120, photo: photo("1639298109207-5a9ccc254481") },
+  { name: "Mesa de jantar", description: "Para reunir a família em volta.", price: 1800, quotas: 18, photo: photo("1605885795793-097ffaee6b7c") },
+  { name: "Chaleira elétrica", description: "Chá quentinho nas noites de inverno.", price: 185, photo: photo("1738520420652-0c47cea3922b") },
+  { name: "Presente livre", description: "Contribua com o valor que desejar.", price: 100, open: true, photo: photo("1513201099705-a9746e1e201f") }
+];

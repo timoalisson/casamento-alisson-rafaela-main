@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4ef">
+  <meta name="description" content="Alisson e Rafaela — nosso casamento, nossa história e nossa lista de presentes.">
+  <title>Alisson & Rafaela | Nosso casamento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio">A <span>&</span> R</a>
+    <nav aria-label="Navegação principal">
+      <a href="#detalhes">O dia</a>
+      <a href="#presentes">Presentes</a>
+      <a href="#confirmar">Confirmar</a>
+    </nav>
+    <a class="nav-cta" href="#presentes">Ver presentes</a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">VAMOS CELEBRAR O AMOR</p>
+        <h1>Alisson <span>&</span><br>Rafaela</h1>
+        <p class="hero-subtitle">Uma nova história começa. E queremos você com a gente.</p>
+        <div class="hero-date">28 . 08 . 2027 <i></i> 17H</div>
+        <a class="button button-light" href="#detalhes">Conheça os detalhes <span>↓</span></a>
+      </div>
+      <div class="hero-note">COM AMOR, ALISSON & RAFAELA</div>
+    </section>
+
+    <section class="intro section-wrap">
+      <p class="eyebrow">UM DIA PARA GUARDAR</p>
+      <h2>O melhor da vida é<br><em>compartilhar</em> momentos.</h2>
+      <p class="intro-copy">Estamos preparando tudo com muito carinho para celebrar esse capítulo especial. Sua presença será o nosso maior presente.</p>
+      <div class="ornament"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"/></svg></div>
+    </section>
+
+    <section class="details section-wrap" id="detalhes">
+      <div class="section-heading">
+        <p class="eyebrow">ANOTE NA AGENDA</p>
+        <h2>O nosso grande dia</h2>
+      </div>
+      <div class="event-date">
+        <span>Sábado</span>
+        <strong>28 de agosto de 2027</strong>
+        <span>às 17h</span>
+      </div>
+      <article class="venue">
+        <div class="venue-info">
+          <p class="eyebrow">ONDE</p>
+          <h3 id="venue-name">Terra Boa</h3>
+          <p class="venue-address" id="venue-address">Paraná · Brasil</p>
+          <p class="venue-note" id="venue-note">O local exato da celebração será divulgado em breve.</p>
+          <a class="button button-dark" id="venue-link" href="https://www.google.com/maps/search/?api=1&query=Terra+Boa%2C+Paran%C3%A1" target="_blank" rel="noopener">Ver no mapa ↗&#xFE0E;</a>
+          <button class="venue-copy" id="venue-copy" type="button" hidden>Copiar endereço</button>
+          <small id="venue-feedback" aria-live="polite"></small>
+        </div>
+        <div class="venue-map" id="venue-map">
+          <svg viewBox="0 0 600 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="600" height="460" fill="#e6e1d5"/>
+            <path d="M0 330C120 290 190 380 330 345S520 270 600 300V460H0Z" fill="#cfd3bf"/>
+            <path d="M390 0C410 70 500 90 600 80V0Z" fill="#d8dac9"/>
+            <g fill="none" stroke="#fffdfa" stroke-linecap="round">
+              <path d="M-10 210C140 180 220 250 330 215S500 150 610 190" stroke-width="16"/>
+              <path d="M210-10C230 110 280 170 300 225S290 370 350 470" stroke-width="12"/>
+              <path d="M-10 90L240 110M70-10L110 470M320 220L610 370M430-10L460 175M110 320L300 290" stroke-width="5"/>
+            </g>
+            <path d="M300 222C272 184 260 168 260 146a40 40 0 1 1 80 0C340 168 328 184 300 222Z" fill="#737b61"/>
+            <path d="M300 162c-13-9-19-15-19-22a10 10 0 0 1 19-4 10 10 0 0 1 19 4c0 7-6 13-19 22Z" fill="#fffdfa"/>
+          </svg>
+        </div>
+      </article>
+    </section>
+
+    <section class="quote-band">
+      <p>“O amor não consiste em olhar um para o outro,<br>mas sim em olhar juntos na mesma direção.”</p>
+      <span>— Antoine de Saint-Exupéry</span>
+    </section>
+
+    <section class="gifts section-wrap" id="presentes">
+      <div class="section-heading">
+        <p class="eyebrow">CARINHO EM FORMA DE PRESENTE</p>
+        <h2>Lista de presentes</h2>
+        <p class="section-description">O maior presente é ter você com a gente nesse momento tão especial. Mas, se quiser nos presentear, preparamos algumas sugestões com carinho — e, se preferir, você também pode contribuir diretamente pelo nosso Pix. Vamos guardar cada gesto com muito amor.</p>
+      </div>
+      <div class="gift-toolbar">
+        <span id="gift-count">Carregando presentes...</span>
+        <label class="search-box"><span>⌕</span><input id="gift-search" type="search" placeholder="Buscar presente..." aria-label="Buscar presente"></label>
+      </div>
+      <div class="gift-filters">
+        <div class="price-filter" id="price-filter" role="group" aria-label="Filtrar por preço"></div>
+        <label class="price-select"><span>Preço</span><select id="price-select"></select></label>
+        <label class="check-filter"><input type="checkbox" id="only-available"> Só disponíveis</label>
+        <label class="sort-filter"><span>Ordenar por</span>
+          <select id="gift-sort">
+            <option value="suggested">Sugestão</option>
+            <option value="asc">Menor preço</option>
+            <option value="desc">Maior preço</option>
+          </select>
+        </label>
+      </div>
+      <div class="gift-grid" id="gift-grid"></div>
+      <p class="gift-footnote">O Pix vai direto para a conta dos noivos. Eles confirmam cada presente com carinho, e isso pode levar alguns dias.</p>
+    </section>
+
+    <section class="pix-section">
+      <div class="pix-card">
+        <div class="pix-symbol"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"/></svg></div>
+        <p class="eyebrow light">PREFERE PRESENTEAR COM PIX?</p>
+        <h2>Você também pode<br><em>contribuir com nossa nova fase.</em></h2>
+        <p>Qualquer valor será recebido com muito carinho.</p>
+        <div class="pix-key-line">
+          <span id="pix-key-display">Chave Pix em breve</span>
+          <button id="copy-pix" class="button button-light small">Copiar chave</button>
+        </div>
+        <small id="pix-feedback" aria-live="polite"></small>
+      </div>
+    </section>
+
+    <section class="rsvp section-wrap" id="confirmar">
+      <p class="eyebrow">VAI SER ESPECIAL TER VOCÊ LÁ</p>
+      <h2>Confirme sua presença</h2>
+      <p>Não imaginamos esse dia sem você. Sua presença fará parte de uma das lembranças mais lindas da nossa história.</p>
+      <a class="button button-dark" id="rsvp-link" href="#" target="_blank" rel="noopener">Confirmar pelo WhatsApp ↗&#xFE0E;</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-monogram">A <span>&</span> R</div>
+    <p>Feito com amor · 28.08.2027</p>
+    <a href="#inicio">Voltar ao início ↑</a>
+    <a class="footer-credit" href="https://bigdevz.com/" target="_blank" rel="noopener">Desenvolvido por BigDev.Z – IT Consulting</a>
+  </footer>
+
+  <button class="music-toggle" id="music-toggle" type="button" aria-label="Tocar música">
+    <span id="music-icon" aria-hidden="true">♫</span>
+    <span id="music-label">Tocar música</span>
+  </button>
+  <span class="music-status" id="music-status" role="status" aria-live="polite"></span>
+  <audio id="background-music" src="/musica.mp3" preload="none" loop></audio>
+
+  <dialog id="gift-dialog" class="gift-dialog" aria-labelledby="dialog-heading">
+    <button class="dialog-close" id="dialog-close" type="button" aria-label="Fechar">×</button>
+    <p class="eyebrow" id="dialog-heading">UM PRESENTE COM CARINHO</p>
+
+    <form id="reserve-form">
+      <div id="step-form">
+        <h2 id="dialog-title"></h2>
+        <p id="dialog-description"></p>
+        <div class="dialog-value" id="dialog-value"></div>
+        <label id="amount-field">Quanto você quer dar? (R$)<input id="reserve-amount" type="number" inputmode="decimal" min="1" max="50000" step="0.01"></label>
+        <div class="quota-field" id="quota-field">
+          <span id="quota-label">Quantas cotas?</span>
+          <div class="stepper" role="group" aria-labelledby="quota-label">
+            <button type="button" id="quota-less" aria-label="Menos uma cota">−</button>
+            <output id="quota-count">1</output>
+            <button type="button" id="quota-more" aria-label="Mais uma cota">+</button>
+            <strong id="quota-total" aria-live="polite"></strong>
+          </div>
+        </div>
+        <label>Seu nome<input id="guest-name" autocomplete="name" maxlength="80" required></label>
+        <label>Recado para os noivos <small>(opcional)</small><textarea id="guest-message" rows="3" maxlength="500"></textarea></label>
+        <p class="dialog-hint" id="reserve-hint"></p>
+        <p class="dialog-error" id="reserve-error" role="alert"></p>
+        <button class="button button-dark" type="submit">Continuar para o Pix</button>
+      </div>
+    </form>
+
+    <form id="paid-form">
+      <div id="step-pix" hidden>
+        <h2 id="pix-title"></h2>
+        <div class="dialog-value" id="pix-value"></div>
+        <p class="pix-timer" id="pix-timer"></p>
+        <img class="pix-qr" id="pix-qr" alt="QR Code do Pix" width="190" height="190">
+        <p class="dialog-hint"><span class="desktop-only">Aponte a câmera do banco para o QR Code ou use o Pix copia e cola:</span><span class="phone-only">Copie o código e, no aplicativo do seu banco, escolha <b>Pix copia e cola</b>:</span></p>
+        <div class="dialog-pix"><span id="pix-code"></span><button class="button button-outline" id="dialog-copy" type="button">Copiar código</button></div>
+        <small id="dialog-feedback" aria-live="polite"></small>
+        <label>Nome de quem fez o Pix<input id="payer-name" maxlength="80" required></label>
+        <p class="dialog-error" id="paid-error" role="alert"></p>
+        <button class="button button-dark" type="submit">Já fiz o Pix</button>
+        <button class="dialog-link" id="cancel-reservation" type="button">Desistir e liberar o presente</button>
+      </div>
+    </form>
+
+    <div id="step-done" hidden>
+      <h2>Muito obrigado!</h2>
+      <p>Avisamos os noivos. Assim que eles virem o Pix na conta, o presente aparece como confirmado na lista.</p>
+      <button class="button button-dark" id="dialog-done" type="button">Voltar para o site</button>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>

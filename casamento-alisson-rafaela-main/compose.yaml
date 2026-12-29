@@ -1,0 +1,84 @@
+name: casamento
+
+services:
+  # Gera a senha do banco na primeira subida; ela só existe no volume "secrets".
+  secrets:
+    image: node:24-alpine
+    network_mode: none
+    command:
+      - node
+      - -e
+      - |
+        const fs = require("fs");
+        const file = "/secrets/db_password";
+        if (!fs.existsSync(file)) fs.writeFileSync(file, require("crypto").randomBytes(32).toString("hex"), { mode: 0o644 });
+    volumes:
+      - secrets:/secrets
+
+  db:
+    image: postgres:17
+    restart: unless-stopped
+    depends_on:
+      secrets:
+        condition: service_completed_successfully
+    environment:
+      POSTGRES_USER: casamento
+      POSTGRES_DB: casamento
+      POSTGRES_PASSWORD_FILE: /secrets/db_password
+    volumes:
+      - db-data:/var/lib/postgresql/data
+      - secrets:/secrets:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U casamento -d casamento -h 127.0.0.1"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  app:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DB_HOST: db
+      DB_PASSWORD_FILE: /secrets/db_password
+      PIX_KEY: 7b615f02-f23c-47f0-9fa6-64ed099ee3c1
+      PIX_HOLDER: ALISSON T O DELPORTO
+      PIX_CITY: TERRA BOA
+    ports:
+      - "127.0.0.1:${APP_PORT:-8124}:3000"
+    volumes:
+      - uploads:/data/uploads
+      - secrets:/secrets:ro
+
+  # Backup diário do banco, mantendo os últimos 14 dias.
+  backup:
+    image: postgres:17
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    entrypoint: ["bash", "-c"]
+    command:
+      - |
+        trap exit TERM
+        while true; do
+          file=/backups/casamento-$$(date +%F-%H%M).dump
+          if PGPASSWORD=$$(cat /secrets/db_password) pg_dump -h db -U casamento -Fc casamento > $$file.tmp; then
+            mv $$file.tmp $$file
+            find /backups -name '*.dump' -mtime +14 -delete
+          else
+            echo "backup falhou" >&2
+          fi
+          sleep 86400 & wait $$!
+        done
+    volumes:
+      - backups:/backups
+      - secrets:/secrets:ro
+
+volumes:
+  secrets:
+  db-data:
+  uploads:
+  backups:

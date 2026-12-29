@@ -1,0 +1,7 @@
+.prank-locked{overflow:hidden}
+.prank-gate{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:24px;text-align:center;color:#fff;background:linear-gradient(#1e1a178c,#1e1a17b3),#4a4039 url('https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=2000&q=80') center/cover}
+.prank-gate h2{margin:0 0 16px;font:500 clamp(38px,8vw,64px)/1.1 'Playfair Display',serif}
+.prank-gate p:not(.eyebrow){margin:0 0 32px;font-size:17px;line-height:1.6;color:#f0f0ea}
+.prank-music{position:fixed;right:16px;bottom:16px;z-index:10;display:grid;place-items:center;width:48px;height:48px;padding:0;border:0;border-radius:50%;background:#34382f;color:#fff;cursor:pointer;box-shadow:0 6px 24px #0005}
+.prank-music i{width:0;height:0;margin-left:4px;border-left:13px solid;border-block:8px solid transparent}
+.prank-music.playing i{width:14px;height:16px;margin:0;border:solid;border-width:0 5px}
