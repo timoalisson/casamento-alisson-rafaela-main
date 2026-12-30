@@ -12,6 +12,11 @@
 .venue-info small{font-size:12px;color:var(--olive);margin-top:8px}
 .venue-map{position:relative;min-height:430px;background:var(--cream)}
 .venue-map svg,.venue-map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.reception-venue{margin-top:24px;padding:32px 44px;display:flex;align-items:center;justify-content:space-between;gap:32px;background:#fffdfa;border:1px solid #eee9e0;box-shadow:0 18px 50px #38372b12}
+.reception-venue-info .eyebrow{margin-bottom:10px}
+.reception-venue-info h3{font:500 32px/1.15 'Playfair Display',serif;margin:0 0 8px}
+.reception-description{margin:12px 0 0;font-size:14px;line-height:1.7;color:var(--muted)}
+.reception-venue .button{flex-shrink:0}
 .quote-band{background:#e9e4da;text-align:center;padding:75px 20px}.quote-band p{font:italic 25px/1.5 'Playfair Display',serif;margin:0 0 15px}.quote-band span{font-size:13px;color:var(--muted);letter-spacing:1px}.gifts{padding-top:110px;padding-bottom:120px}.section-description{max-width:510px;margin:20px auto 0;color:#686a60;font-size:16px;line-height:1.8}[hidden]{display:none!important}
 .gift-toolbar{display:flex;justify-content:space-between;align-items:center;margin:52px 0 22px;font-size:14px;color:var(--muted)}
 .search-box{border-bottom:1px solid #bcbdb4;display:flex;gap:8px;align-items:center;padding:7px 0}
@@ -99,6 +104,9 @@
 .venue-info h3{font-size:32px}
 .venue-copy{align-self:center}
 .venue-map{min-height:240px}
+.reception-venue{align-items:stretch;flex-direction:column;padding:30px 24px;text-align:center;gap:20px}
+.reception-venue-info h3{font-size:29px}
+.reception-venue .button{width:100%}
 .quote-band p{font-size:20px}
 .gift-toolbar{gap:12px;align-items:flex-start;flex-direction:column;margin-top:36px}
 .search-box,.search-box input{width:100%}

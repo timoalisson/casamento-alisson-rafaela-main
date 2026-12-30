@@ -16,11 +16,7 @@ await mkdir(`${out}/demo`, { recursive: true });
 for (const file of ["style.css", "script.js", "painel.css", "painel.js"]) await cp(`${root}public/${file}`, `${out}/${file}`);
 for (const file of ["prank.js", "prank.css", "fake-api.js"]) await cp(`${root}zoeira/${file}`, `${out}/${file}`);
 
-// A música não vem com o projeto: coloque o arquivo em zoeira/musica.mp3.
-await cp(`${root}zoeira/musica.mp3`, `${out}/musica.mp3`).catch(error => {
-  if (error.code !== "ENOENT") throw error;
-  console.warn("Aviso: falta zoeira/musica.mp3, então a zoeira vai ficar muda.");
-});
+await cp(`${root}public/musica.mp3`, `${out}/musica.mp3`);
 
 // Hospedagem estática nem sempre serve .mjs como JavaScript, então tudo vira .js na mesma pasta.
 const api = replaceOnce(await readFile(`${root}demo/api.mjs`, "utf8"), "../server/src/pix.js", "./pix.js");
